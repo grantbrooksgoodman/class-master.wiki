@@ -18,6 +18,11 @@ This application will be tab bar based, and on both teacher and student side hav
 ## View/View Controllers/Classes
 
 ## Data Models
+- User
+  -- Teacher
+  -- Student
+
+- Quiz
 
 # MVP Milestones
 Week Three:
@@ -48,4 +53,4 @@ Week Seven
 Week Eight
 - Submit to iTunes Connect.
 - Contact schools.
-- Figure out a business plan
+- Figure out a business plan.
