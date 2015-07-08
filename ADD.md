@@ -21,9 +21,10 @@ This application will be tab bar based, and on both teacher and student side hav
 User:
 - Teacher
 - Student
+- Administrator
 
-- Class
-
+Class:
+- Students
 - Examination
 
 # MVP Milestones
