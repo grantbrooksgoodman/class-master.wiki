@@ -18,11 +18,13 @@ This application will be tab bar based, and on both teacher and student side hav
 ## View/View Controllers/Classes
 
 ## Data Models
-- User
-  -- Teacher
-  -- Student
+User:
+- Teacher
+- Student
 
-- Quiz
+- Class
+
+- Examination
 
 # MVP Milestones
 Week Three:
