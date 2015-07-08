@@ -5,6 +5,7 @@ Class Master is an application that aims to help students more accurately commun
 This application will be tailored specifically for teachers and students alike. The education level of the students should be from the sixth grade to the twelfth. The application will be used during normal school days, and only the teacher will be able to use it after-hours. 
 
 # Experience
+The user will enter the application, and be presented with a login screen. This will allow them to login, and proceed to a list of classes. The teacher can select to administer a class, enroll students, and more. The student can sign in to classes, and interact with any assignments the teacher has posted.
 
 # Technical
 
@@ -19,14 +20,32 @@ This application will be tab bar based, and on both teacher and student side hav
 ## Data Models
 
 # MVP Milestones
-Week Three
+Week Three:
+- Complete framework of user interface in a storyboard.
+- Add placeholder methods and functions to the source code files
+- Integrate Parse.
 
 Week Four
+- Integrate Parse login.
+- Complete teacher class in Parse and in the application.
+- Polish the user interface and write documentation.
 
 Week Five
+- Complete student class in Parse and in the application.
+- Integrate basic peer-to-peer client-side networking into the application.
+- Continue to write documentation.
 
 Week Six
+- Finish networking and communication.
+- Polish the user interface.
+- Clean code.
 
 Week Seven
+- Finish the user interface.
+- Be fully aware of compatibility constraints.
+- Create icons.
 
 Week Eight
+- Submit to iTunes Connect.
+- Contact schools.
+- Figure out a business plan
