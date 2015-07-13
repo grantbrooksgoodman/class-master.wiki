@@ -25,12 +25,18 @@ User:
 
 Class:
 - Students
-- Examination
+
+Examination:
+- Subject
+- Question
+- Answer
+- Choice
+- Number
 
 # MVP Milestones
 Week Three:
 - Complete framework of user interface in a storyboard.
-- Add placeholder methods and functions to the source code files
+- Add placeholder methods and functions to the source code files.
 - Integrate Parse.
 
 Week Four
@@ -44,7 +50,7 @@ Week Five
 - Continue to write documentation.
 
 Week Six
-- Finish networking and communication.
+- Finish networking and communication, including teachers, students, and their roles on the network.
 - Polish the user interface.
 - Clean code.
 
