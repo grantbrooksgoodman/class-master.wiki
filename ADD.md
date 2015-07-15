@@ -10,7 +10,7 @@ The user will enter the application, and be presented with a login screen. This 
 # Technical
 
 ## External Services
-This application will make use of the Parse API, and perhaps multiple APIs related to peer-to-peer networking.
+This application will make use of the Parse API.
 
 ## Screens
 This application will be tab bar based, and on both teacher and student side have a login screen. The teacher's view will display a list of classes and perhaps a schedule. The student's view will display their classes.
@@ -25,13 +25,20 @@ User:
 
 Class:
 - Students
+- Current Assignments
+- Teacher
+- Period
+- Subject
+- Room Number
 
 Examination:
 - Subject
-- Question
+- Choices
+
+Question:
+- Subject
 - Answer
-- Choice
-- Number
+- Pointer to Next Question
 
 # MVP Milestones
 Week Three:
